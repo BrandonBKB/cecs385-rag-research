@@ -1,0 +1,8 @@
+{"qid": "maud_014", "chunker": "fixed", "embedder": "mpnet", "judge": "mlx-community/Qwen2.5-7B-Instruct-4bit", "verdict_v2_raw": "CORRECT", "correct_v2": true}
+{"qid": "cuad_114", "chunker": "fixed", "embedder": "minilm", "judge": "mlx-community/Qwen2.5-7B-Instruct-4bit", "verdict_v2_raw": "UNPARSED: and the fact that these licenses are subject to the terms of", "correct_v2": false}
+{"qid": "cuad_114", "chunker": "fixed", "embedder": "mpnet", "judge": "mlx-community/Qwen2.5-7B-Instruct-4bit", "verdict_v2_raw": "INCORRECT", "correct_v2": false}
+{"qid": "cuad_114", "chunker": "fixed", "embedder": "bge-large", "judge": "mlx-community/Qwen2.5-7B-Instruct-4bit", "verdict_v2_raw": "INCORRECT", "correct_v2": false}
+{"qid": "cuad_114", "chunker": "breakpoint", "embedder": "minilm", "judge": "mlx-community/Qwen2.5-7B-Instruct-4bit", "verdict_v2_raw": "INCORRECT", "correct_v2": false}
+{"qid": "cuad_189", "chunker": "fixed", "embedder": "minilm", "judge": "mlx-community/Qwen2.5-7B-Instruct-4bit", "verdict_v2_raw": "INCORRECT", "correct_v2": false}
+{"qid": "cuad_189", "chunker": "fixed", "embedder": "mpnet", "judge": "mlx-community/Qwen2.5-7B-Instruct-4bit", "verdict_v2_raw": "INCORRECT", "correct_v2": false}
+{"qid": "contractnli_150", "chunker": "breakpoint", "embedder": "minilm", "judge": "mlx-community/Qwen2.5-7B-Instruct-4bit", "verdict_v2_raw": "CORRECT", "correct_v2": true}

@@ -1,0 +1,23 @@
+{
+  "embedder_for_tuning": "minilm",
+  "tune_questions": 185,
+  "chunkers": {
+    "fixed": {
+      "params": {},
+      "tune_recall": 0.394
+    },
+    "breakpoint": {
+      "params": {
+        "percentile": 90
+      },
+      "tune_recall": 0.3627
+    },
+    "cluster": {
+      "params": {
+        "lam": 0.7
+      },
+      "tune_recall": 0.3428
+    }
+  },
+  "frozen_at": "2026-11-15 17:34 EST"
+}

@@ -1,0 +1,76 @@
+sample 300 questions (251 legal, 49 finance); 0 rows already done
+W1203 20:46:46.716000 48936 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 4966.93it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+contexts built: fixed minilm
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  79%|███████▉  | 158/199 [00:00<00:00, 1569.37it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 1650.64it/s]
+contexts built: fixed mpnet
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights:   1%|▏         | 5/391 [00:00<00:08, 45.25it/s]Loading weights:  53%|█████▎    | 209/391 [00:00<00:00, 1136.97it/s]Loading weights:  83%|████████▎ | 325/391 [00:00<00:00, 952.13it/s] Loading weights: 100%|██████████| 391/391 [00:00<00:00, 880.83it/s]
+contexts built: fixed bge-large
+contexts built: breakpoint minilm
+contexts built: breakpoint mpnet
+contexts built: breakpoint bge-large
+contexts built: cluster minilm
+contexts built: cluster mpnet
+contexts built: cluster bge-large
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 4023.10it/s]
+q 1/300  9 rows in 1.4 min  (9.5 s/row)
+q 2/300  18 rows in 2.5 min  (8.5 s/row)
+q 3/300  27 rows in 4.1 min  (9.1 s/row)
+q 4/300  36 rows in 5.2 min  (8.6 s/row)
+q 5/300  45 rows in 6.3 min  (8.3 s/row)
+q 6/300  54 rows in 7.5 min  (8.3 s/row)
+q 7/300  63 rows in 8.5 min  (8.1 s/row)
+q 8/300  72 rows in 9.4 min  (7.8 s/row)
+q 9/300  81 rows in 10.3 min  (7.7 s/row)
+q 10/300  90 rows in 11.5 min  (7.7 s/row)
+q 11/300  99 rows in 12.7 min  (7.7 s/row)
+q 12/300  108 rows in 13.8 min  (7.7 s/row)
+q 13/300  117 rows in 14.2 min  (7.3 s/row)
+q 14/300  126 rows in 15.2 min  (7.2 s/row)
+q 15/300  135 rows in 15.9 min  (7.1 s/row)
+q 16/300  144 rows in 16.9 min  (7.0 s/row)
+q 17/300  153 rows in 18.2 min  (7.2 s/row)
+q 18/300  162 rows in 19.9 min  (7.4 s/row)
+q 19/300  171 rows in 21.3 min  (7.5 s/row)
+q 20/300  180 rows in 22.4 min  (7.5 s/row)
+q 21/300  189 rows in 23.5 min  (7.5 s/row)
+q 22/300  198 rows in 24.7 min  (7.5 s/row)
+q 23/300  207 rows in 25.8 min  (7.5 s/row)
+q 24/300  216 rows in 26.3 min  (7.3 s/row)
+q 25/300  225 rows in 27.4 min  (7.3 s/row)
+q 26/300  234 rows in 28.6 min  (7.3 s/row)
+q 27/300  243 rows in 29.8 min  (7.4 s/row)
+q 28/300  252 rows in 30.4 min  (7.2 s/row)
+q 29/300  261 rows in 31.9 min  (7.3 s/row)
+q 30/300  270 rows in 33.0 min  (7.3 s/row)
+q 31/300  279 rows in 33.6 min  (7.2 s/row)
+q 32/300  288 rows in 34.9 min  (7.3 s/row)
+q 33/300  297 rows in 35.6 min  (7.2 s/row)
+q 34/300  306 rows in 36.6 min  (7.2 s/row)
+q 35/300  315 rows in 37.4 min  (7.1 s/row)
+q 36/300  324 rows in 38.2 min  (7.1 s/row)
+q 37/300  333 rows in 39.5 min  (7.1 s/row)
+q 38/300  342 rows in 40.7 min  (7.1 s/row)
+q 39/300  351 rows in 41.9 min  (7.2 s/row)
+q 40/300  360 rows in 42.9 min  (7.2 s/row)
+q 41/300  369 rows in 43.9 min  (7.1 s/row)
+q 42/300  378 rows in 44.9 min  (7.1 s/row)
+q 43/300  387 rows in 46.1 min  (7.1 s/row)
+q 44/300  396 rows in 47.3 min  (7.2 s/row)
+q 45/300  405 rows in 48.4 min  (7.2 s/row)
+q 46/300  414 rows in 49.7 min  (7.2 s/row)
+q 47/300  423 rows in 51.4 min  (7.3 s/row)
+q 48/300  432 rows in 53.6 min  (7.5 s/row)
+q 49/300  441 rows in 56.3 min  (7.7 s/row)
+q 50/300  450 rows in 57.2 min  (7.6 s/row)
+q 51/300  459 rows in 58.3 min  (7.6 s/row)
+q 52/300  468 rows in 59.4 min  (7.6 s/row)
+q 53/300  477 rows in 59.9 min  (7.5 s/row)
+q 54/300  486 rows in 61.2 min  (7.6 s/row)
+q 55/300  495 rows in 62.6 min  (7.6 s/row)
+q 56/300  504 rows in 63.7 min  (7.6 s/row)
+q 57/300  513 rows in 64.6 min  (7.6 s/row)
+q 58/300  522 rows in 65.1 min  (7.5 s/row)
+q 59/300  531 rows in 66.3 min  (7.5 s/row)
+q 60/300  540 rows in 66.9 min  (7.4 s/row)

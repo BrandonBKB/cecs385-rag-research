@@ -1,0 +1,19 @@
+[project]
+name = "cecs385-rag-research"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "markdown>=3.11.4",
+    "matplotlib>=3.11.2",
+    "mlx-lm>=0.32.2",
+    "numpy>=2.5.5",
+    "pandas>=3.1.1",
+    "pymupdf>=2.1",
+    "requests>=2.34.2",
+    "scikit-learn>=1.9.1",
+    "scipy>=1.18.1",
+    "sentence-transformers>=6.3.0",
+    "statsmodels>=0.15.0",
+    "tiktoken>=0.14.0",
+    "torch>=2.15.0",
+]

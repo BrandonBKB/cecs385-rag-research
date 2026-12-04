@@ -1,0 +1,7 @@
+dataset,chunker,bge-large,minilm,mpnet
+financebench,breakpoint,20.13,16.22,19.68
+financebench,cluster,16.2,12.28,16.6
+financebench,fixed,21.89,19.57,22.22
+legalbench,breakpoint,42.17,36.14,42.99
+legalbench,cluster,37.46,30.48,38.9
+legalbench,fixed,43.59,37.72,44.34

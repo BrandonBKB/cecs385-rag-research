@@ -1,0 +1,10 @@
+chunker,embedder,recall,correct
+breakpoint,bge-large,35.5,28.3
+breakpoint,minilm,31.9,21.7
+breakpoint,mpnet,34.1,21.7
+cluster,bge-large,29.3,21.7
+cluster,minilm,24.3,21.7
+cluster,mpnet,33.1,26.7
+fixed,bge-large,37.9,21.7
+fixed,minilm,35.8,30.0
+fixed,mpnet,42.2,33.3

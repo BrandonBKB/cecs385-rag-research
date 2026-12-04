@@ -1,0 +1,52 @@
+{
+  "pooled": {
+    "chunker": {
+      "chi2": 37.44,
+      "p": 7.42e-09,
+      "n": 741
+    },
+    "embedder": {
+      "chi2": 46.79,
+      "p": 6.91e-11,
+      "n": 741
+    }
+  },
+  "legalbench": {
+    "chunker": {
+      "chi2": 26.12,
+      "p": 2.13e-06,
+      "n": 626
+    },
+    "embedder": {
+      "chi2": 39.0,
+      "p": 3.4e-09,
+      "n": 626
+    }
+  },
+  "financebench": {
+    "chunker": {
+      "chi2": 12.64,
+      "p": 0.0018,
+      "n": 115
+    },
+    "embedder": {
+      "chi2": 7.82,
+      "p": 0.02,
+      "n": 115
+    }
+  },
+  "fixed_mpnet": {
+    "zero_recall_pct": 47.0,
+    "zero_recall_right_doc_pct": 88.2,
+    "recall_by_subset": {
+      "contractnli": 49.3,
+      "cuad": 48.1,
+      "domain-relevant": 18.0,
+      "maud": 13.1,
+      "metrics-generated": 19.4,
+      "novel-generated": 30.0,
+      "privacy_qa": 69.2
+    },
+    "share_zero_all_setups_pct": 52.0
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "H1": {
+    "embedder_means": {
+      "bge-large": 37.71,
+      "minilm": 31.87,
+      "mpnet": 38.57
+    },
+    "chunker_means": {
+      "breakpoint": 37.06,
+      "cluster": 32.42,
+      "fixed": 38.68
+    },
+    "embedder_spread_pts": 6.7,
+    "chunker_spread_pts": 6.26,
+    "supported": true
+  },
+  "H2": {
+    "breakpoint": {
+      "mean_diff_pts": 1.62,
+      "ci95": [
+        -0.08,
+        3.32
+      ],
+      "within_2pts": false
+    },
+    "cluster": {
+      "mean_diff_pts": 6.26,
+      "ci95": [
+        4.19,
+        8.33
+      ],
+      "within_2pts": false
+    }
+  },
+  "anova_recall": {
+    "chunker": {
+      "F": 22.11,
+      "p": 3.46e-10,
+      "partial_eta_sq": 0.029
+    },
+    "embedder": {
+      "F": 26.69,
+      "p": 4.11e-12,
+      "partial_eta_sq": 0.035
+    },
+    "chunker:embedder": {
+      "F": 0.46,
+      "p": 0.762,
+      "partial_eta_sq": 0.001
+    }
+  },
+  "H1_legalbench": {
+    "n_questions": 626,
+    "embedder_means": {
+      "bge-large": 41.08,
+      "minilm": 34.78,
+      "mpnet": 42.07
+    },
+    "chunker_means": {
+      "breakpoint": 40.43,
+      "cluster": 35.61,
+      "fixed": 41.88
+    },
+    "embedder_spread_pts": 7.29,
+    "chunker_spread_pts": 6.27,
+    "anova": {
+      "chunker": {
+        "F": 17.54,
+        "p": 3.07e-08,
+        "partial_eta_sq": 0.027
+      },
+      "embedder": {
+        "F": 24.62,
+        "p": 3.25e-11,
+        "partial_eta_sq": 0.038
+      },
+      "chunker:embedder": {
+        "F": 0.39,
+        "p": 0.817,
+        "partial_eta_sq": 0.001
+      }
+    },
+    "H2": {
+      "breakpoint": {
+        "mean_diff_pts": 1.45,
+        "ci95": [
+          -0.47,
+          3.37
+        ],
+        "within_2pts": false
+      },
+      "cluster": {
+        "mean_diff_pts": 6.27,
+        "ci95": [
+          3.91,
+          8.63
+        ],
+        "within_2pts": false
+      }
+    }
+  },
+  "H1_financebench": {
+    "n_questions": 115,
+    "embedder_means": {
+      "bge-large": 19.41,
+      "minilm": 16.02,
+      "mpnet": 19.5
+    },
+    "chunker_means": {
+      "breakpoint": 18.68,
+      "cluster": 15.03,
+      "fixed": 21.23
+    },
+    "embedder_spread_pts": 3.48,
+    "chunker_spread_pts": 6.2,
+    "anova": {
+      "chunker": {
+        "F": 5.96,
+        "p": 0.00299,
+        "partial_eta_sq": 0.05
+      },
+      "embedder": {
+        "F": 2.11,
+        "p": 0.123,
+        "partial_eta_sq": 0.018
+      },
+      "chunker:embedder": {
+        "F": 0.13,
+        "p": 0.971,
+        "partial_eta_sq": 0.001
+      }
+    },
+    "H2": {
+      "breakpoint": {
+        "mean_diff_pts": 2.55,
+        "ci95": [
+          -0.84,
+          5.94
+        ],
+        "within_2pts": false
+      },
+      "cluster": {
+        "mean_diff_pts": 6.2,
+        "ci95": [
+          2.53,
+          9.87
+        ],
+        "within_2pts": false
+      }
+    }
+  },
+  "indexing_seconds": {
+    "chunking": {
+      "breakpoint": 74.0,
+      "cluster": 75.1,
+      "fixed": 0.1
+    },
+    "embedding": {
+      "bge-large": {
+        "breakpoint": 684.5,
+        "cluster": 754.6,
+        "fixed": 601.2
+      },
+      "minilm": {
+        "breakpoint": 154.1,
+        "cluster": 165.6,
+        "fixed": 46.2
+      },
+      "mpnet": {
+        "breakpoint": 336.8,
+        "cluster": 367.6,
+        "fixed": 290.1
+      }
+    }
+  }
+}

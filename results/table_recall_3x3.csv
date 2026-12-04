@@ -1,0 +1,4 @@
+chunker,minilm,mpnet,bge-large
+fixed,34.91,40.91,40.22
+breakpoint,33.05,39.37,38.75
+cluster,27.66,35.44,34.16
